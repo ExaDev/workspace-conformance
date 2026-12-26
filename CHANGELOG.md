@@ -1,3 +1,9 @@
+## [4.0.5](https://github.com/ExaDev/workspace-conformance/compare/v4.0.4...v4.0.5) (2026-12-26)
+
+### Continuous Integration
+
+* run on GitHub-hosted runners ([c9f646d](https://github.com/ExaDev/workspace-conformance/commit/c9f646df7d6697e10633626129650879ebb9e62e))
+
 ## [4.0.4](https://github.com/ExaDev/workspace-conformance/compare/v4.0.3...v4.0.4) (2026-11-23)
 
 ### Bug Fixes
